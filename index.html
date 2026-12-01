@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fbe7ef">
+<title>A Little Universe Made for Anshiii</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stars" aria-hidden="true"></div>
+<div class="music-pill" id="musicPill" hidden>
+  <span class="music-dot"></span><span id="musicLabel">Birthday piano</span>
+  <button id="musicToggle" class="tiny-btn" aria-label="Pause music">Ⅱ</button>
+</div>
+
+<main>
+  <section class="scene active" id="gate">
+    <div class="gate-card glass">
+      <div class="eyebrow">A LITTLE SURPRISE · JUST FOR YOU</div>
+      <div class="moon">✦</div>
+      <h1>A little world<br><em>for Anshiii</em></h1>
+      <p class="lead">Some things are too special to fit inside an ordinary card.</p>
+      <label for="secret">Enter your secret word</label>
+      <input id="secret" type="password" placeholder="Your secret word" autocomplete="off">
+      <p class="error" id="error" aria-live="polite"></p>
+      <button class="primary" id="unlock">Unlock your surprise <span>♡</span></button>
+      <p class="small-note">A quiet little universe is waiting.</p>
+    </div>
+  </section>
+
+  <section class="scene" id="welcome">
+    <div class="scene-inner center">
+      <div class="eyebrow">16 · 12 · 2026</div>
+      <div class="balloon-field" aria-hidden="true"><i>♡</i><i>✿</i><i>♡</i><i>✧</i><i>♡</i></div>
+      <p class="script">Today is all about you</p>
+      <h1 class="big-title">Happy Birthday,<br><em>Anshiii!</em></h1>
+      <p class="lead narrow">I made a little universe for you. Take your time, look around, and enjoy every tiny piece of it.</p>
+      <div class="button-row"><button class="primary next" data-next="gallery">Let's begin <span>♡</span></button></div>
+      <p class="small-note">Tip: the music button in the corner lets you pause or mute.</p>
+    </div>
+  </section>
+
+  <section class="scene" id="gallery">
+    <div class="scene-inner">
+      <div class="eyebrow">CHAPTER 01 · THE GIRL I ADORE</div>
+      <h2>A few of my<br><em>favourite views</em></h2>
+      <p class="lead narrow">Seven little moments. One very special person. Tap a photograph to see it a little closer.</p>
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="photo-card" data-photo="0"><img src="assets/memory-01.jpg" alt="Anshiii's photo"><span>My favourite smile.</span></button>
+        <button class="photo-card" data-photo="1"><img src="assets/memory-02.jpg" alt="Anshiii's photo"><span>How can someone be this cute?</span></button>
+        <button class="photo-card" data-photo="2"><img src="assets/memory-03.jpg" alt="Anshiii's photo"><span>My pretty girl.</span></button>
+        <button class="photo-card" data-photo="3"><img src="assets/memory-04.jpg" alt="Anshiii's photo"><span>My favourite view in this universe.</span></button>
+        <button class="photo-card" data-photo="4"><img src="assets/memory-05.jpg" alt="Anshiii's photo"><span>That smile is my weakness.</span></button>
+        <button class="photo-card" data-photo="5"><img src="assets/memory-06.jpg" alt="Anshiii's photo"><span>My Fitcheck queen. hehe!</span></button>
+        <button class="photo-card" data-photo="6"><img src="assets/memory-07.jpg" alt="Anshiii's photo"><span>Forever my favourite person.</span></button>
+      </div>
+      <div class="chapter-footer">
+        <p class="small-note">No filters. No face edits. Just your original photographs, exactly as you sent them.</p>
+        <button class="primary next" data-next="littlethings">There's more for you <span>♡</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" id="littlethings">
+    <div class="scene-inner center">
+      <div class="eyebrow">CHAPTER 02 · LITTLE THINGS</div>
+      <h2>Things that make<br><em>you, you</em></h2>
+      <p class="lead narrow">Some things deserve to be said out loud. Tap each little note.</p>
+      <div class="note-stack">
+        <button class="note" data-note="Your eyes, your smile, and that little way you make an ordinary moment feel special.">✿ <span>Your eyes & your smile</span><b>+</b></button>
+        <button class="note" data-note="Your Fitcheck. Yes, I had to include it. Some inside jokes deserve their own place in a birthday surprise.">♡ <span>Your legendary Fitcheck</span><b>+</b></button>
+        <button class="note" data-note="The way you speak, laugh, walk, and simply be yourself. I notice more than you know.">✧ <span>Your little ways</span><b>+</b></button>
+        <button class="note" data-note="You accept me as I am. That means more to me than I can properly explain.">☾ <span>The way you understand me</span><b>+</b></button>
+      </div>
+      <div class="note-reveal" id="noteReveal" aria-live="polite">Choose a note to open it…</div>
+      <button class="primary next" data-next="hands">One more little moment <span>♡</span></button>
+    </div>
+  </section>
+
+  <section class="scene" id="hands">
+    <div class="scene-inner center">
+      <div class="eyebrow">CHAPTER 03 · OUR LITTLE MOMENT</div>
+      <h2>Even without a picture<br><em>of us together…</em></h2>
+      <p class="lead narrow">This one is still special to me.</p>
+      <figure class="hands-frame">
+        <img src="assets/our-little-moment.jpg" alt="A photograph of two hands holding each other">
+        <figcaption>One little moment I want to keep close. ♡</figcaption>
+      </figure>
+      <p class="small-note narrow">Some memories don't need a perfect photograph to mean everything.</p>
+      <button class="primary next" data-next="envelope">I wrote something for you <span>♡</span></button>
+    </div>
+  </section>
+
+  <section class="scene" id="envelope">
+    <div class="scene-inner center">
+      <div class="eyebrow">CHAPTER 04 · FROM MY HEART</div>
+      <h2>A letter,<br><em>just for you</em></h2>
+      <p class="lead narrow">Take a breath. This part is from me to you.</p>
+      <button class="envelope" id="openLetter" aria-label="Open the love letter">
+        <span class="envelope-flap"></span><span class="envelope-heart">♡</span><span class="envelope-label">For Anshiii</span>
+      </button>
+      <p class="small-note">Tap the envelope when you're ready.</p>
+      <div class="letter-panel" id="letterPanel" hidden>
+        <div class="letter-top">A note from your favourite person <span>♡</span></div>
+        <div id="letterText" class="letter-text"></div>
+        <button class="secondary" id="showAll" hidden>Show the whole letter</button>
+        <p class="small-note" id="letterHint">Your words are appearing one by one… take your time.</p>
+        <button class="primary next" id="letterContinue" data-next="final" hidden>Keep this little promise <span>♡</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="scene" id="final">
+    <div class="scene-inner center final-scene">
+      <div class="eyebrow">ONE LAST THING</div>
+      <div class="final-stars">✦　♡　✧　♡　✦</div>
+      <p class="script">A lifetime of choosing you…</p>
+      <h1 class="final-quote">If I could choose one person to meet in every lifetime, I'd still choose you, <em>Anshiii.</em></h1>
+      <div class="final-photo"><img src="assets/our-little-moment.jpg" alt="Our little moment"></div>
+      <p class="final-signoff">Happy Birthday, Malkin ji. ❤️</p>
+      <p class="script">Forever yours ♡</p>
+      <p class="small-note">You can come back to this little universe whenever you want.</p>
+      <button class="secondary" id="restart">Visit our little universe again</button>
+    </div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" aria-modal="true" role="dialog" hidden>
+  <button class="close-lightbox" id="closeLightbox" aria-label="Close">×</button>
+  <button class="lightbox-arrow" id="prevPhoto" aria-label="Previous photo">‹</button>
+  <figure><img id="lightboxImage" src="" alt="Anshiii photograph"><figcaption id="lightboxCaption"></figcaption></figure>
+  <button class="lightbox-arrow" id="nextPhoto" aria-label="Next photo">›</button>
+</div>
+
+<audio id="birthdayAudio" loop preload="none" src="assets/birthday-piano.mp3"></audio>
+<audio id="romanticAudio" loop preload="none" src="assets/romantic-piano.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>
